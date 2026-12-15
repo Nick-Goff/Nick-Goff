@@ -1,8 +1,21 @@
-- 👋 Hi, I’m @Nick-Goff
-- 👀 I’m interested in learning full-stack web development and programming.
-- 🌱 I’m currently learning HTML, CSS, JavaScript, Node.js, React.js, and Python.
-- 💞️ I’m looking to collaborate on web-dev, server back-end dev, and game dev projects.
-- 📫 How to reach me E-mail: nickgoff7845@gmail.com
+### Hey there, I'm Nick 👋
+
+I work in **AI tech** by day and spend my off-hours building from scratch, tinkering with home servers, and leveling up my backend engineering skills. 
+
+- 🔭 **Currently building:** Rebuilding my personal portfolio at [nickgoff.com](https://www.nickgoff.com) from scratch with vanilla HTML, CSS, and JavaScript
+- 🌱 **Currently sharpening:** Python fundamentals, backend architecture, and AI engineering
+- 🛠️ **What I enjoy:** Custom web dev, Lua scripting & game modding, and home server setups
+- 🎨 **Creative side:** Video editing, graphic design, and music production
+
+---
+
+### Tech & Tools
+`Python` • `JavaScript` • `HTML/CSS` • `Lua` • `Docker` • `Linux` • `Git`
+
+---
+
+### Find Me Online
+- 🌐 **Portfolio:** [nickgoff.com](https://www.nickgoff.com)
 
 <!---
 Nick-Goff/Nick-Goff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
